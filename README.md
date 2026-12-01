@@ -124,7 +124,3 @@ Three seeds (7, 42, 123) at 10,000 documents and 30 tokens agreed within 1% on i
 6. **Simple API and web UI:** use FastAPI to let users choose BM25 or semantic search.
 7. **HNSW approximate nearest-neighbor search:** implement it and compare against exact search.
 8. **Hybrid lexical/semantic search:** combine BM25 and semantic scores into a single ranking.
-
-## Development Philosophy
-
-Simple baseline -> measure -> profile -> optimize. Each optimization is compared against a simpler reference implementation for correctness, retrieval quality, and performance.
